@@ -1,0 +1,572 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7fafc;
+    color: #263445;
+    line-height: 1.7;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h3, .logo, .nav-links, button {
+    font-family: 'Poppins', sans-serif;
+}
+
+    background: #f7fafc;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #123b63;
+}
+
+.logo span {
+    color: #16a085;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263445;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #16a085;
+}
+
+.language-btn {
+    padding: 10px 18px;
+    background: #e7f5f1;
+    border: none;
+    border-radius: 8px;
+    color: #08785e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 520px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #e3f3ff, #e5f8ef);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #119879;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    color: #123b63;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #159b7c;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #526477;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #119879;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #08785e;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 2px solid #119879;
+    color: #119879;
+}
+
+.secondary-btn:hover {
+    background: #119879;
+    color: white;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 75px 10%;
+    text-align: center;
+    background: white;
+}
+
+.about h2,
+.categories h2,
+.schemes h2,
+.contact h2 {
+    font-size: 34px;
+    color: #123b63;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    color: #657386;
+    font-size: 17px;
+}
+
+/* CATEGORY SECTION */
+.categories {
+    padding: 75px 8%;
+    text-align: center;
+    background: #f3f8fc;
+}
+
+.section-description {
+    color: #718096;
+    margin-bottom: 35px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.category-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+    border-bottom: 4px solid #16a085;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.category-card h3 {
+    color: #123b63;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: #718096;
+}
+
+/* SCHEME SECTION */
+.schemes {
+    padding: 75px 8%;
+    text-align: center;
+    background: white;
+}
+
+.scheme-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 65px 20px;
+    text-align: center;
+    background: #e7f5f1;
+}
+
+/* FOOTER */
+footer {
+    background: #123b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .about h2,
+    .categories h2,
+    .schemes h2 {
+        font-size: 27px;
+    }
+}
+
+/* PREMIUM JANASEVA DESIGN */
+
+::selection {
+    background: #16a085;
+    color: white;
+}
+
+.logo {
+    letter-spacing: -1px;
+    font-size: 32px;
+}
+
+.nav-links a {
+    position: relative;
+    padding-bottom: 6px;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: #16a085;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 90% 20%,
+        rgba(22,160,133,0.15), transparent 30%),
+        linear-gradient(120deg, #eaf5ff, #e8f9f1);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    letter-spacing: -1.5px;
+}
+
+.hero-description {
+    max-width: 650px;
+    line-height: 1.9;
+}
+
+.about,
+.categories,
+.schemes {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.category-card {
+    border: 1px solid #e8eef3;
+    border-bottom: 4px solid #16a085;
+    transition: all 0.35s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(145deg, #ffffff, #effaf6);
+}
+
+.category-card h3 {
+    font-size: 19px;
+    letter-spacing: -0.4px;
+}
+
+.category-card p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about h2,
+.categories h2,
+.schemes h2,
+.contact h2 {
+    letter-spacing: -0.8px;
+}
+
+footer {
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+/* SCHEME SEARCH AND FILTER */
+
+.scheme-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 35px auto;
+}
+
+.scheme-controls input,
+.scheme-controls select {
+    padding: 15px 18px;
+    border: 1px solid #dce6ed;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    outline: none;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.scheme-controls input {
+    width: min(100%, 400px);
+}
+
+.scheme-controls input:focus,
+.scheme-controls select:focus {
+    border-color: #16a085;
+    box-shadow: 0 0 0 3px rgba(22,160,133,0.12);
+}
+
+/* SCHEME CARDS */
+
+.scheme-card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    text-align: left;
+    border: 1px solid #e5edf2;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.scheme-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+    border-color: #16a085;
+}
+
+.scheme-card h3 {
+    color: #123b63;
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.scheme-category {
+    display: inline-block;
+    background: #e5f7f1;
+    color: #08785e;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.scheme-card p {
+    color: #718096;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.scheme-link {
+    display: inline-block;
+    color: #119879;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.scheme-link:hover {
+    color: #123b63;
+}
+
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    color: #718096;
+}
+
+@media (max-width: 600px) {
+    .scheme-controls {
+        flex-direction: column;
+    }
+
+    .scheme-controls input,
+    .scheme-controls select {
+        width: 100%;
+    }
+}
+
+/* ===== Eligibility Checker Page ===== */
+
+.eligibility-section {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 50, 100, 0.12);
+}
+
+.eligibility-section h1 {
+    text-align: center;
+    color: #123b66;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.eligibility-section p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+#eligibilityForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+#eligibilityForm label {
+    display: block;
+    color: #243b53;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#eligibilityForm input,
+#eligibilityForm select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #f8fafc;
+    font-size: 15px;
+    outline: none;
+}
+
+#eligibilityForm input:focus,
+#eligibilityForm select:focus {
+    border-color: #1677c8;
+    box-shadow: 0 0 0 3px rgba(22, 119, 200, 0.12);
+}
+
+#eligibilityForm button {
+    grid-column: 1 / -1;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #1261a0, #168aad);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#eligibilityForm button:hover {
+    background: #0b4778;
+    transform: translateY(-2px);
+}
+
+#eligibilityResult {
+    margin-top: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .eligibility-section {
+        margin: 20px;
+        padding: 22px;
+    }
+
+    #eligibilityForm {
+        grid-template-columns: 1fr;
+    }
+}
